@@ -212,7 +212,7 @@
       "steppedLine": false,
       "targets": [
         {
-          "expr": "jaeger_in_queue_latency_sum / jaeger_in_queue_latency_count",
+          "expr": "jaeger_collector_in_queue_latency_sum / jaeger_collector_in_queue_latency_count",
           "format": "time_series",
           "hide": false,
           "interval": "",
@@ -311,7 +311,7 @@
       "steppedLine": false,
       "targets": [
         {
-          "expr": "jaeger_batch_size",
+          "expr": "jaeger_collector_batch_size",
           "format": "time_series",
           "interval": "",
           "intervalFactor": 1,
@@ -606,7 +606,7 @@
       "steppedLine": false,
       "targets": [
         {
-          "expr": "jaeger_save_latency_sum / jaeger_save_latency_count",
+          "expr": "jaeger_collector_save_latency_sum / jaeger_collector_save_latency_count",
           "format": "time_series",
           "interval": "",
           "intervalFactor": 1,
@@ -703,7 +703,7 @@
       "steppedLine": false,
       "targets": [
         {
-          "expr": "jaeger_traces_received_total{svc=\"$svc\"}",
+          "expr": "jaeger_collector_traces_received_total{svc=\"$svc\"}",
           "interval": "",
           "legendFormat": "",
           "refId": "A"
@@ -798,7 +798,7 @@
       "steppedLine": false,
       "targets": [
         {
-          "expr": "jaeger_traces_saved_by_svc_total{svc=\"$svc\"}",
+          "expr": "jaeger_collector_traces_saved_by_svc_total{svc=\"$svc\"}",
           "interval": "",
           "legendFormat": "",
           "refId": "A"
