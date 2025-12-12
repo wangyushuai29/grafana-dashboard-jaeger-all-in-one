@@ -1,6 +1,6 @@
 # grafana-dashboard-jaeger-all-in-one
 
-官方链接： https://grafana.com/grafana/dashboards/12535
+官方链接： https://grafana.com/grafana/dashboards/24551
 
 Dashboard for monitoring jaeger-all-in-one running in a k8s environment. Relying on the official mirror, four core monitoring indicators of Jaeger Collector are added.
 
